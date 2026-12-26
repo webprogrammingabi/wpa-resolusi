@@ -1,0 +1,4 @@
+Rencana Software Engineer WPA
+- Belajar bikin website dari awal HTML
+- CSS
+- Javascript
